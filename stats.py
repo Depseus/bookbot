@@ -22,9 +22,17 @@ def get_char_count(text):
                 '8', '9', '!', '@', '#', '$', '%', '^', '&', '*', '(',
                 ')', '-', '_', '=', '+', '[', '{', ']', '}', '|', '\\',
                 ';', ':', '"', '\'', ',', '<', '.', '>', '/', '?', '`',
-                ' ', '~'
+                ' ', '~', 'â', 'æ', 'ê', 'ë', 'ô'
                 ]
     for char in dict_list:
         count = str(text.lower().count(char))
         char_count_dict[char] = int(count)
     return char_count_dict
+#-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=-=-=-=-=--=-=
+
+
+def sort_dictionary(dictionary):
+    sorted_dict = dict(sorted(dictionary.items(), key=lambda item: item[1],reverse=True))
+    for item in sorted_dict:
+        print(f"{item}: {sorted_dict[item]}")
+    
